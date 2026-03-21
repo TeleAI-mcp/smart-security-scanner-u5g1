@@ -1,2 +1,3 @@
-# smart-security-scanner-u5g1
-A security vulnerability scanner for modern development workflows
+# Smart Security Scanner U5G1
+
+A security vulnerability scanner for modern development workflows.
